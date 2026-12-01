@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quiz Score Tracker</title>
+<style>
+body{font-family:Arial;background:#eff6ff;padding:25px}
+main{max-width:450px;margin:auto;background:white;padding:25px;border-radius:12px}
+input,button{width:100%;padding:12px;margin:8px 0;box-sizing:border-box}
+button{background:#2563eb;color:white;border:0;cursor:pointer}
+li{padding:12px;background:#dbeafe;margin:8px 0}
+</style>
+</head>
+<body>
+<main>
+<h1>Quiz Score Tracker</h1>
+<input id="student" placeholder="Student name">
+<input id="score" type="number" min="0" max="100" placeholder="Score (0-100)">
+<button id="add">Add Score</button>
+<h3 id="average">Average: 0</h3>
+<ul id="list"></ul>
+</main>
+<script>
+const student=document.getElementById("student");
+const score=document.getElementById("score");
+const list=document.getElementById("list");
+const average=document.getElementById("average");
+let records=[];
+
+function render(){
+list.innerHTML="";
+records.forEach((r,i)=>{
+const li=document.createElement("li");
+li.textContent=r.name+" — "+r.score+" points ";
+const btn=document.createElement("button");
+btn.textContent="Delete";
+btn.onclick=()=>{
+records.splice(i,1);
+render();
+};
+li.append(btn);
+list.append(li);
+});
+const avg=records.length?
+records.reduce((s,r)=>s+r.score,0)/records.length:0;
+average.textContent="Average: "+avg.toFixed(2);
+}
+document.getElementById("add").onclick=()=>{
+const name=student.value.trim();
+const value=Number(score.value);
+if(!name||score.value===""||!Number.isFinite(value)||value<0||value>100){
+alert("Enter a name and a valid score.");
+return;
+}
+records.push({name,score:value});
+student.value="";
+score.value="";
+render();
+};
+render();
+</script>
+</main>
+</body>
+</html>
