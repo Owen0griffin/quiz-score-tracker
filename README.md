@@ -10,3 +10,5 @@ A simple application for recording quiz scores.
 
 ## Purpose
 To help students monitor quiz performance.
+## Usage
+Record your quiz results and review your performance over time.
