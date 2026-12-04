@@ -12,3 +12,5 @@ A simple application for recording quiz scores.
 To help students monitor quiz performance.
 ## Usage
 Record your quiz results and review your performance over time.
+## Example
+Record quiz scores of 80, 85, and 90.
