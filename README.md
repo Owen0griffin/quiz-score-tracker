@@ -14,3 +14,5 @@ To help students monitor quiz performance.
 Record your quiz results and review your performance over time.
 ## Example
 Record quiz scores of 80, 85, and 90.
+## Project Goals
+Help learners monitor their academic performance.
