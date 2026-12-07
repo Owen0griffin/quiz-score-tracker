@@ -19,3 +19,5 @@ Help learners monitor their academic performance.
 ## Key Benefits
 - Organized quiz records
 - Easier score monitoring
+## Future Improvements
+- Add score comparison charts.
