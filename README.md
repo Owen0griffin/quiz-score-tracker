@@ -21,3 +21,5 @@ Help learners monitor their academic performance.
 - Easier score monitoring
 ## Future Improvements
 - Add score comparison charts.
+## Usage Tips
+Record quiz scores using a consistent scoring scale.
