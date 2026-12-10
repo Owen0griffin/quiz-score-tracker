@@ -23,3 +23,5 @@ Help learners monitor their academic performance.
 - Add score comparison charts.
 ## Usage Tips
 Record quiz scores using a consistent scoring scale.
+## Testing Checklist
+- [ ] Verify average quiz score calculations.
